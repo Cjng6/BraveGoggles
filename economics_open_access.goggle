@@ -1,0 +1,39 @@
+! Economics Open Access Goggle
+! Boosts academic and institutional open-access sources
+! Excludes paywalled news sites for better snippet quality
+!
+! Rationale: Paywalled sites return truncated snippets (~50 words vs 200-300)
+! Open-access sources provide fuller context for Grok-2 synthesis
+
+! Tier 1: Authoritative institutional sources (+200% boost)
+$boost=2,site=nber.org
+$boost=2,site=federalreserve.gov
+$boost=2,site=imf.org
+$boost=2,site=worldbank.org
+$boost=2,site=bis.org
+$boost=2,site=treasury.gov
+$boost=2,site=bea.gov
+$boost=2,site=bls.gov
+$boost=2,site=ssrn.com
+$boost=2,site=arxiv.org
+
+! Tier 2: Quality think tanks and research organizations (+150% boost)
+$boost=1.5,site=voxeu.org
+$boost=1.5,site=brookings.edu
+$boost=1.5,site=piie.com
+$boost=1.5,site=oecd.org
+$boost=1.5,site=cepr.org
+$boost=1.5,site=minneapolisfed.org
+$boost=1.5,site=stlouisfed.org
+$boost=1.5,site=kansascityfed.org
+$boost=1.5,site=newyorkfed.org
+
+! Exclude major paywalled news sites
+$discard,site=wsj.com
+$discard,site=ft.com
+$discard,site=bloomberg.com
+$discard,site=economist.com
+$discard,site=nytimes.com
+$discard,site=washingtonpost.com
+$discard,site=barrons.com
+$discard,site=businessinsider.com

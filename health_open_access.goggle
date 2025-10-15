@@ -1,0 +1,45 @@
+! Health Open Access Goggle
+! Boosts authoritative medical and health research sources
+! Excludes paywalled journals and news sites for better snippet quality
+!
+! Rationale: Medical paywalls severely limit snippet access
+! Open-access health sources provide fuller clinical context for analysis
+
+! Tier 1: Authoritative medical and government health sources (+200% boost)
+$boost=2,site=nih.gov
+$boost=2,site=cdc.gov
+$boost=2,site=who.int
+$boost=2,site=pubmed.ncbi.nlm.nih.gov
+$boost=2,site=medrxiv.org
+$boost=2,site=biorxiv.org
+$boost=2,site=plos.org
+$boost=2,site=bmcmedicine.biomedcentral.com
+$boost=2,site=clinicaltrials.gov
+$boost=2,site=fda.gov
+
+! Tier 2: Quality medical institutions and open-access sources (+150% boost)
+$boost=1.5,site=cochrane.org
+$boost=1.5,site=health.harvard.edu
+$boost=1.5,site=mayoclinic.org
+$boost=1.5,site=hopkinsmedicine.org
+$boost=1.5,site=clevelandclinic.org
+$boost=1.5,site=uptodate.com
+$boost=1.5,site=medlineplus.gov
+$boost=1.5,site=frontiersin.org
+
+! Note: We DO include high-quality open-access journals that have free content
+$boost=1.3,site=thelancet.com
+$boost=1.3,site=nejm.org
+$boost=1.3,site=bmj.com
+$boost=1.3,site=jamanetwork.com
+$boost=1.3,site=nature.com
+
+! Exclude paywalled news and general media
+$discard,site=nytimes.com
+$discard,site=washingtonpost.com
+$discard,site=wsj.com
+$discard,site=bloomberg.com
+$discard,site=reuters.com
+$discard,site=webmd.com
+$discard,site=healthline.com
+$discard,site=medicalnewstoday.com
